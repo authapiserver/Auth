@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1774475270306,
+      "tag": "0000_tough_boomer",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1774475407402,
+      "tag": "0001_known_tony_stark",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1774801238775,
+      "tag": "0002_daily_peter_quill",
+      "breakpoints": true
+    }
+  ]
+}
